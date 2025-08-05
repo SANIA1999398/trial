@@ -1,0 +1,35 @@
+/* Basic reset and background */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    text-align: center;
+    padding-top: 50px;
+}
+
+/* Heading style */
+h1 {
+    color: #007acc;
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+/* Paragraph style */
+p {
+    font-size: 1.2em;
+    margin: 0 auto;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+/* Optional: Add box around your content */
+.container {
+    background: white;
+    padding: 40px;
+    margin: 0 auto;
+    max-width: 700px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
